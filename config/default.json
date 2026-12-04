@@ -1,0 +1,6 @@
+{
+  "parameter_status": "provisional reconstruction; not original experimental settings",
+  "seed": 2026,
+  "esmd": {"curves": 2, "k_min": 5, "k_max": 20, "epsilon_fraction": 0.001, "residual_extrema": 4, "max_modes": 24},
+  "learners": {"steps": 3, "bp_hidden": [32, 16], "bp_iterations": 300, "rf_trees": 100, "rf_depth": null, "elm_hidden": 64, "elm_rcond": 1e-8, "lstm_hidden": 32, "lstm_epochs": 100, "lstm_lr": 0.001, "lstm_batch": 64}
+}
